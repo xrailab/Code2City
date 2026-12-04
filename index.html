@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>An implementation of the City Metaphor through Virtual Reality</title>
   <link rel="stylesheet" href="style.css">
+  <script src="video.js" defer></script>
 </head>
 <body>
   <header>
@@ -237,7 +238,7 @@ Unreal Engine 4 allows 3D applications to be developed using two different style
 <strong>Blueprints Visual Scripting</strong> and <strong>C++ programming language</strong>. These programming styles can be mixed 
 to simplify the development process and for this reason, we used both styles. The C++ programming 
 language was used to read the Tree-Type structure and create the mesh that belongs to the Code2City. 
-In particular, the XML file was read using the <a href="https://www.boost.org">Boost C++ libraries</a> which encapsulate the 
+In particular, the XML file was read using the <a href="https://www.boost.org/">Boost C++ libraries</a> which encapsulate the 
 <a href="http://rapidxml.sourceforge.net/">Rapidxml library</a> as default parse with a higher level interface and easy to use and to reconstruct the XML 
 schema in the C++ data structure.
 
@@ -289,7 +290,14 @@ the user can view detailed information on metrics belonging to the represented t
     <section class="section" id="video" aria-labelledby="heading-video">
       <div class="section-heading"><h2 id="heading-video">Video</h2></div>
       <div class="section-body prose">
-<span id="toc5"></span><figure><video src="assets/media/Code2City.mp4" controls preload="metadata" width="1920" height="1048" aria-labelledby="video-caption"></video><figcaption id="video-caption">An example of Navigation and Interaction with FindBugs City representation</figcaption></figure>
+        <span id="toc5"></span>
+        <figure>
+          <video id="code2city-video" controls preload="metadata" playsinline width="1920" height="1048" aria-labelledby="video-caption"></video>
+          <figcaption id="video-caption">An example of Navigation and Interaction with FindBugs City representation</figcaption>
+          <p id="video-status" role="status" hidden></p>
+          <p id="video-fallback" hidden><a href="http://graphics.unibas.it/Code2City/Code2City.mp4">Open the original video</a></p>
+          <noscript><p><a href="http://graphics.unibas.it/Code2City/Code2City.mp4">Open the original video</a></p></noscript>
+        </figure>
       </div>
     </section>
     <section class="section" id="resources" aria-labelledby="heading-resources">
